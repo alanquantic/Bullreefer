@@ -1,0 +1,98 @@
+export const generatorRows = [
+  ["Cont.AC output", "15KW/18.75KVA"],
+  ["Voltage(V)", "3-phase 380V~460V"],
+  ["Output Current", "23.5A"],
+  ["Power Factor", "COSΦ=0.8"],
+  ["Number of\nphases/number of lines", "3-Phase 4-Wire"],
+  ["Noice level for silent type", "68/7M"],
+  ["Displacement", "2.43L"],
+  ["Rated speed", "60HZ 1800/rpm"],
+];
+
+export const containerRows = [
+  ["Characteristics", "High strength, attractive & durable,\neasy to repair"],
+  ["", "Comply with ISO standard"],
+  ["", "Suitable for sea and land transport"],
+  ["", "Door frame can be AL profile or\nhard PVC profile"],
+  ["", "Foam thickness can be specified"],
+  ["", "T-floor"],
+  ["Others", "Markings and drawings available\nupon request"],
+];
+
+export const products = [
+  {
+    slug: "clip-on-bl-18-us",
+    aliases: ["clip-on-cbl-18-us"],
+    homeTitle: ["BULL CLIP ON CBL-", "18 US GENERATOR"],
+    heroTitle: ["BULL CLIP ON CBL-18 US"],
+    kind: "generator",
+    heading: ["GENERATOR SET TECHNICAL", "PARAMETERS"],
+    thumbnail: "/images/product-clip-generator.png",
+    detailImage: "/images/detail-clip-generator.png",
+    alt: "Bull clip on CBL-18 US generator",
+    imageBox: "h-[125px] w-[205px]",
+    detailImageClass: "w-full max-w-[500px]",
+    tableRows: [
+      ...generatorRows,
+      ["External dimensions\n(L*W*H)mm", "2330×755×1080"],
+      ["Oil volume", "480L"],
+      ["Unit weight", "880kg"],
+    ],
+    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-CLIP-ON-CBL-18-US-·-BULL-REEFER.pdf",
+    namePlaceholder: "Name",
+  },
+  {
+    slug: "iso-40hc-reefer-container",
+    homeTitle: ["BULL ISO 40'HC", "REEFER CONTAINER"],
+    heroTitle: ["BULL ISO 40'HC REEFER", "CONTAINER"],
+    kind: "container",
+    heading: ["PRODUCT DESCRIPTION"],
+    thumbnail: "/images/product-iso-container.png",
+    detailImage: "/images/detail-iso-container.png",
+    alt: "Bull ISO 40 foot high cube reefer container",
+    imageBox: "h-[132px] w-[230px]",
+    detailImageClass: "w-full max-w-[520px]",
+    tableRows: [...containerRows, ["Capacity", "67.4m3"]],
+    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-ISO-40HC-REEFER-CONTAINER-·-BULL-REEFER.pdf",
+    namePlaceholder: "Your Name",
+  },
+  {
+    slug: "underslung-ubl-18-us",
+    homeTitle: ["BULL UNDERSLUNG", "UBL-18 US", "GENERATOR"],
+    heroTitle: ["BULL UNDERSLUNG UBL-18", "US"],
+    kind: "generator",
+    heading: ["GENERATOR SET TECHNICAL", "PARAMETERS"],
+    thumbnail: "/images/product-underslung.png",
+    detailImage: "/images/detail-underslung.png",
+    alt: "Bull underslung UBL-18 US generator",
+    imageBox: "h-[125px] w-[235px]",
+    detailImageClass: "w-full max-w-[500px]",
+    tableRows: [
+      ...generatorRows,
+      ["External dimensions\n(L*W*H)mm", "1370×1633×805"],
+      ["Oil volume", "200L"],
+      ["Unit weight", "670kg"],
+    ],
+    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-UNDERSLUNG-UBL-18-U-·-BULL-REEFER.pdf",
+    namePlaceholder: "Your Name",
+  },
+  {
+    slug: "53-reefer-container",
+    homeTitle: ["53' REEFER", "CONTAINER"],
+    heroTitle: ["BULL 53' REEFER", "CONTAINER"],
+    kind: "container",
+    heading: ["PRODUCT DESCRIPTION"],
+    thumbnail: "/images/product-53-reefer.png",
+    detailImage: "/images/detail-53-container.png",
+    alt: "53 foot reefer container",
+    imageBox: "h-[132px] w-[230px]",
+    detailImageClass: "w-full max-w-[520px]",
+    tableRows: [...containerRows, ["Capacity", "97.3m3"]],
+    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-53-REEFER-CONTAINER-·-BULL-REEFER.pdf",
+    namePlaceholder: "Your Name",
+  },
+];
+
+export function getProduct(slug) {
+  return products.find((product) => product.slug === slug || product.aliases?.includes(slug));
+}
