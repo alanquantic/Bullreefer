@@ -38,7 +38,7 @@ export const products = [
       ["Oil volume", "480L"],
       ["Unit weight", "880kg"],
     ],
-    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-CLIP-ON-CBL-18-US-·-BULL-REEFER.pdf",
+    dataSheet: "/pdfs/bull-clip-on-cbl-18-us.pdf",
     namePlaceholder: "Name",
   },
   {
@@ -53,7 +53,7 @@ export const products = [
     imageBox: "h-[132px] w-[230px]",
     detailImageClass: "w-full max-w-[520px]",
     tableRows: [...containerRows, ["Capacity", "67.4m3"]],
-    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-ISO-40HC-REEFER-CONTAINER-·-BULL-REEFER.pdf",
+    dataSheet: "/pdfs/bull-iso-40hc-reefer-container.pdf",
     namePlaceholder: "Your Name",
   },
   {
@@ -73,7 +73,7 @@ export const products = [
       ["Oil volume", "200L"],
       ["Unit weight", "670kg"],
     ],
-    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-UNDERSLUNG-UBL-18-U-·-BULL-REEFER.pdf",
+    dataSheet: "/pdfs/bull-underslung-ubl-18-u.pdf",
     namePlaceholder: "Your Name",
   },
   {
@@ -88,7 +88,7 @@ export const products = [
     imageBox: "h-[132px] w-[230px]",
     detailImageClass: "w-full max-w-[520px]",
     tableRows: [...containerRows, ["Capacity", "97.3m3"]],
-    dataSheet: "https://bullreefer.com/wp-content/uploads/2024/08/BULL-53-REEFER-CONTAINER-·-BULL-REEFER.pdf",
+    dataSheet: "/pdfs/bull-53-reefer-container.pdf",
     namePlaceholder: "Your Name",
   },
 ];
